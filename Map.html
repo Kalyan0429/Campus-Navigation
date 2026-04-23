@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Navigation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Campus Map</h2>
+
+<img src="https://via.placeholder.com/600x400?text=Campus+Map" id="map">
+
+<h3 id="destination"></h3>
+<p id="directions"></p>
+
+<script>
+    const params = new URLSearchParams(window.location.search);
+    const location = params.get("loc");
+
+    let directionsText = "";
+
+    if (location === "blockA") {
+        directionsText = "Go straight → Turn left → Block A";
+    } else if (location === "blockB") {
+        directionsText = "Go straight → Turn right → Block B";
+    } else if (location === "library") {
+        directionsText = "Walk forward → Library on the left";
+    } else if (location === "lab") {
+        directionsText = "Go straight → First floor → Computer Lab";
+    }
+
+    document.getElementById("destination").innerText = "Destination: " + location;
+    document.getElementById("directions").innerText = directionsText;
+</script>
+
+</body>
+</html>

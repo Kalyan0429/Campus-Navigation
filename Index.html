@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>QR Code Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Campus QR Code Generator</h2>
+
+<select id="location">
+    <option value="map.html?loc=blockA">Block A</option>
+    <option value="map.html?loc=blockB">Block B</option>
+    <option value="map.html?loc=library">Library</option>
+    <option value="map.html?loc=lab">Computer Lab</option>
+</select>
+
+<button onclick="generateQR()">Generate QR</button>
+
+<div id="qrcode"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
